@@ -49,7 +49,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm7-3.25v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5a.75.75 0 0 1 1.5 0Z"/>
                                         </svg>
-                                        511 hours played
+                                        515 hours played
                                     </div>
                                 </div>
                                 <div class="infos">
@@ -57,7 +57,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 16H2.75A1.75 1.75 0 0 1 1 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 0 1 4.75 0ZM2.5 7.5v6.75c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V7.5Zm10.75-4H2.75a.25.25 0 0 0-.25.25V6h11V3.75a.25.25 0 0 0-.25-.25Z"/>
                                         </svg>
-                                        Last played on 2 Dec 2026
+                                        Last played on 4 Dec 2026
                                     </div>
                                 </div>
                                 <div class="achievements">
@@ -66,7 +66,17 @@
                                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                                 <path d="M3.217 6.962A3.75 3.75 0 0 1 0 3.25v-.5C0 1.784.784 1 1.75 1h1.356c.228-.585.796-1 1.462-1h6.864c.647 0 1.227.397 1.462 1h1.356c.966 0 1.75.784 1.75 1.75v.5a3.75 3.75 0 0 1-3.217 3.712 5.014 5.014 0 0 1-2.771 3.117l.144 1.446c.005.05.03.12.114.204.086.087.217.17.373.227.283.103.618.274.89.568.285.31.467.723.467 1.226v.75h1.25a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5H4v-.75c0-.503.182-.916.468-1.226.27-.294.606-.465.889-.568.139-.048.266-.126.373-.227.084-.085.109-.153.114-.204l.144-1.446a5.015 5.015 0 0 1-2.77-3.117ZM4.5 1.568V5.5a3.5 3.5 0 1 0 7 0V1.568a.068.068 0 0 0-.068-.068H4.568a.068.068 0 0 0-.068.068Zm2.957 8.902-.12 1.204c-.093.925-.858 1.47-1.467 1.691a.766.766 0 0 0-.3.176c-.037.04-.07.093-.07.21v.75h5v-.75c0-.117-.033-.17-.07-.21a.766.766 0 0 0-.3-.176c-.609-.221-1.374-.766-1.466-1.69l-.12-1.204a5.064 5.064 0 0 1-1.087 0ZM13 2.5v2.872a2.25 2.25 0 0 0 1.5-2.122v-.5a.25.25 0 0 0-.25-.25H13Zm-10 0H1.75a.25.25 0 0 0-.25.25v.5c0 .98.626 1.813 1.5 2.122Z"/>
                                             </svg>
-                                            45 / 75 achievements unlocked
+                                            46 / 75 achievements unlocked
+                                        </div>
+                                    </div>
+                                    <div class="achievement">
+                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAABQYHAgME/8QAKhAAAQQCAgEDAgcBAAAAAAAAAQIDBAUGEQchEgAxQRMWIiMyUVJhcRX/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AMYpRVfIuQznrmGmwbeU63GCnFJMGI2tTSXWyP0uLcQ4rfe/FI9tkDZWB2rmc1mKSM4sJUhpLkybNbmFtUWIlQS039MKH5iyrtSt661179HDd7Fxyy48amPIaZyGqeQHD0C+hSEtpJ/0Ogf25/fpghY3X4vjSs94+hw7axdZkSZdlePutvqGyVlKdaCtpUNED4Gz6BXi4FatZzZ4pHzmwjSHUtzIU12YXFSYilFLrf0yo/mIKelJ1vvfXsSyqirOOshhPU0NNe2wppuSEuFRnRHFpaU64T+pxDq21b615qHtokvOxuvyjG057yDCiVNi0zHkxLKkfdceSNjwKk60VbKRoA/I2PS9zHfRcjtOQmojqXWMfqWmy6k7SmQtSgsA/6WwR+7Y/b0E5wOoRyPxnW0U8S4n21ZOOLsUslTTUJxJW6kq/mFJ2lPZJKevc+rJwxyVUWk+8gVSZLWMUsONHr4am/J36KAsOSF/J2fEaGz7dbJ9Idjxtl1cuIrEstDMeA+qRDiuJLQbUVeXZTsLO/lQ79ZMyrTFcgavrXGV1K5bgZuZVYUPwnAdlEsNg+TTjbnivQ/CdH2J7B85o5GqKmwpYFqJD2M3MWTFsISG/F0tK8PpyUfOgfIAHRPZ10PUZzuoRxxxnZUUAS5f3LZNuIsVMlLTsJsBbSQr+ZUr8SeiCFdfPpskyLLJsievKTHf+yuGsx6abYlDEFpI7XKDW/J1xx0rX30Nj3I611nGuWzzL+68tD0ae+mRMitpLwcUFeXRVoIO/lI69B//Z" alt="" />
+                                        <div>
+                                            <div class="name">
+                                                <div>Kindred Judgement</div>
+                                                <div class="unlocked">3 Dec 2026</div>
+                                            </div>
+                                            <div class="description">Complete "Kindred Judgment"</div>
                                         </div>
                                     </div>
                                     <div class="achievement">
@@ -80,18 +90,8 @@
                                         </div>
                                     </div>
                                     <div class="achievement">
-                                        <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAgACADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABwUG/8QALRAAAgICAQIEBQMFAAAAAAAAAQIDBAURBgAhBxITMRQiMkGSFVFhM2JygZH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8An8jnwsrX62Zpvc5XbyN6rUnsQJPXgWJUeGMK50qlHTflXZLE77dbLw98N5ctwHE52TJtj5blb4swY6xZhiRSpKjQlI37b0AB3A6KuSX1s8pjvqQUhOWzZ/wC/Dw/9Ndfy6XfDnkGar+BFTLYvG1IMdj8eyTpceZ5Z1iTTvGANBW+Yj7Dv+3QFvPafK8TNcMGGlzWKhRZFvSXbtiGRWG9BTIoJA3sEEDyn9uqvGLGEC4+HD0Xp8qrZGjXtT14EgglEqu80ekPzp5Ff6l2CoO+/W/5rj8xT8G+R0+TQx06P6dBB68txZAHhVVV0RE2TIyqdE/cdEHHMhHX5VLkOyxTHE5sD+wr8PN+LWG/HoJsWDvZKC5GpWtDPxavFHas7SGNopovWVpNEKQ0cu9/763vhFf5FxbEch4/yyOxew60nxtWCjNDZAmLOSn17DESexA7a/jd7k3DrseTOb4hYhr3yWNnHWx6lK8GGmDxnsGI9zrv79j36xUtupEHi5DRscfyNeu8VNZFCmBmY+Y1rLkRd09NR5tFQhCtsDYXPEbkXJ+eYPKces8Nnx8dqaFKUlrJRRtHPHpj51cjuU821HsO/wBiejxsHexlepGwWxFDxaeOWzXJeF2mml9BVfWiS0kWv560cc2OuBKOFp381JagijvpT0XnKt29e2pEY+TzI3k+rzDZJB6QcFxSxNdqZHkQrJ8Gipj8PS2KWPUbI0D/AFJNkkufudj7aD//2Q==" alt="" />
                                         <div>
-                                            <div class="name">
-                                                <div>Solstheim Explorer</div>
-                                                <div class="unlocked">28 Nov 2026</div>
-                                            </div>
-                                            <div class="description">Discover 30 locations on the island of Solstheim</div>
-                                        </div>
-                                    </div>
-                                    <div class="achievement">
-                                        <div>
-                                            <div class="description ellipsis">+43 others...</div>
+                                            <div class="description ellipsis">+44 others...</div>
                                         </div>
                                     </div>
                                 </div>
